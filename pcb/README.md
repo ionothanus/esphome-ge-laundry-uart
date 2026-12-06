@@ -5,7 +5,7 @@ This directory keeps every board revision in a separate package so source files,
 [Back to the project overview](../README.md) · [PCB ordering guide](ORDERING.md)
 
 > [!IMPORTANT]
-> For a new build, start with [Rev 2.2](rev2.2/README.md). Older revisions are retained for repair information and project history.
+> For the fork hardware, see [Rev 3.0](rev3.0/README.md) for the saved manufacturing package and [Rev 3.1](rev3.1/README.md) for the later layout. [Rev 2.2](rev2.2/README.md) is the upstream manufacturing candidate.
 
 ## What the folders mean
 
@@ -18,6 +18,8 @@ This directory keeps every board revision in a separate package so source files,
 
 | Revision | Status | Available material |
 | --- | --- | --- |
+| [Rev 3.1](rev3.1/README.md) | Layout revision | Editable KiCad design. |
+| [Rev 3.0](rev3.0/README.md) | Built and tested | Saved JLCPCB Gerbers, BOM, and placement file. |
 | [Rev 2.2](rev2.2/README.md) | Manufacturing candidate | Corrected KiCad source, matched factory package, and validation exports. |
 | [Rev 2.1](rev2.1/README.md) | Built; superseded | KiCad 9 source, JLCPCB package, drill maps, and repair image. |
 | [Rev 2.0](rev2.0/README.md) | Built; superseded | PCBA archive, schematic, board model, renders, and photographs. |

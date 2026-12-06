@@ -7,6 +7,8 @@ Local Home Assistant control and monitoring for compatible GE appliances through
 
 ![Assembled Rev 2-era adapter](pcb/rev2.0/images/assembled-board.jpg)
 
+This fork includes the [manufactured Rev 3.0 hardware](pcb/rev3.0/README.md), the [Rev 3.1 KiCad layout](pcb/rev3.1/README.md), and the [printed Rev 3 enclosure](case/rev3/README.md).
+
 The project began as an effort to integrate a GE washer and dryer with Home Assistant. An ESP32 powered by the appliance communication port reports information such as remaining time and cycle completion through ESPHome. Early work involved researching the GEA2 and GEA3 protocols and the U+ Connect module; later, [GE Appliances](https://github.com/geappliances) and [FirstBuild](https://firstbuild.com/inventions/home-assistant-adapter/) published additional hardware and protocol information. The maintained ESPHome implementation now lives in [mguaylam/esphome-gea](https://github.com/mguaylam/esphome-gea), while this repository provides compatible hardware, reference configurations, manufacturing files, and enclosures.
 
 ## Getting started
