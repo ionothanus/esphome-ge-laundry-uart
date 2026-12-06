@@ -5,4 +5,4 @@ These STL exports were used to print the enclosure for the [Rev 3.0 PCB](../../p
 - [Base STL](exports/onionstraws_base_v3.stl)
 - [Lid STL](exports/onionstraws_lid_v3.stl)
 
-The editable Fusion archive and STEP export for this enclosure are pending.
+The [editable Fusion archive](v3-case.f3z) contains the enclosure design.
