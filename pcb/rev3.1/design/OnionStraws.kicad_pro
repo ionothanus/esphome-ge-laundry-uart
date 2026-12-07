@@ -83,6 +83,10 @@
           ""
         ],
         [
+          "diff_pair_gap_out_of_range|61100048|105020048|541bd883-fd85-477d-a835-c03de1043024|6c41b298-aa4b-425d-b2db-539629f548bc",
+          "Close enough"
+        ],
+        [
           "footprint_type_mismatch|83857888|102574350|085bc4b8-9c85-4c3b-9e87-7ace19c05713|00000000-0000-0000-0000-000000000000",
           ""
         ],
@@ -117,6 +121,10 @@
         [
           "silk_edge_clearance|91781681|110000000|0bd299d4-c29c-4903-84ad-869dffc0b9c5|a19dba58-71b2-4b6c-b31b-a301bd576c3e",
           ""
+        ],
+        [
+          "starved_thermal|55885000|83625000|b0d0946e-a0e0-48c5-9817-25aa91de0db2|754d780e-0e33-4c61-bae7-401eb8c88c84|F.Cu",
+          "Manual trace to via making second spoke"
         ]
       ],
       "meta": {
@@ -306,7 +314,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2.2"
+      "sch_revision": "3.1"
     },
     "layer_pairs": [],
     "layer_presets": [],

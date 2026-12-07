@@ -19,6 +19,14 @@ Follow the [firmware setup guide](firmware/README.md) to choose a GEA2 or GEA3 c
 
 ### I want to order a board
 
+#### New! ESP32-C6 design
+
+Start with [PCB Rev 3.1](pcb/rev3.1/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md). Rev 3.1 massages the layout from 3.0, but has not yet been printed or tested. 3.0 has been manufactured and tested and is fine too. 
+
+Rev 3.0 was quoted at something like USD$25/board shipped for five boards. The ESP32-C6 and the new regulators did increase the BOM cost, unfortunately. 
+
+#### Existing ESP32 designs
+
 Start with [PCB Rev 2.2](pcb/rev2.2/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md). Rev 2.2 corrects the known Rev 2.0 and Rev 2.1 board-file problems.
 
 **Current status:** Rev 2.2 is the recommended manufacturing candidate; physical testing is still pending. A JLCPCB quote checked on September 19, 2026 was **$78.07 before shipping and tax for five fully assembled boards**, or about **$15.61 per board**. Prices and component availability can change.

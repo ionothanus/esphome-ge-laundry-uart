@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "Onion Straws C6")
-		(date "2026-11-08")
-		(rev "2.2")
+		(date "2026-12-06")
+		(rev "3.1")
 	)
 	(lib_symbols
 		(symbol "+3V3_1"
@@ -19367,7 +19367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 52.705 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20080,7 +20080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 176.53 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -22091,7 +22091,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 63.5 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -23729,7 +23729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 53.34 161.925 0)
 			(hide yes)
 			(show_name no)
@@ -27786,7 +27786,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 356.235 161.925 0)
 			(hide yes)
 			(show_name no)
@@ -27865,7 +27865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 356.235 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -29122,7 +29122,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "OnionStraws:TestPoint_Pad_D2.0mm_1.25mmSilk"
 			(at 357.505 179.07 0)
 			(hide yes)
 			(show_name no)
