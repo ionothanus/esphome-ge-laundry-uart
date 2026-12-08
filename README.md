@@ -25,20 +25,20 @@ There are two revisions of the ESP32-C6 board available:
 
 | Revision | Status | Ordering information |
 | --- | --- | --- |
-| Rev 3.1 | Latest design, untested | [Rev 3.1 files and documentation](pcb/rev3.1/README.md) |
-| Rev 3.0 | Manufactured and tested | [Rev 3.0 manufacturing files and documentation](pcb/rev3.0/README.md) |
+| Rev 3.1 | Latest design, untested | [Order Rev 3.1](pcb/ORDERING.md#rev-31) |
+| Rev 3.0 | Manufactured and tested | [Order Rev 3.0](pcb/ORDERING.md#rev-30) |
 
 Rev 3.1 incorporates some minor layout improvements over Rev 3.0, primarily around the voltage regulators. The manufacturing files have been updated, but this revision has not yet been manufactured or tested.
 
 If you want the latest design and don't mind being the first to test it, order Rev 3.1. If you want a board that has already been manufactured and tested on actual appliances, order Rev 3.0.
 
-**Use the Gerber, BOM and CPL files corresponding to the revision you intend to order.** The ordering guide below applies only to Rev 2.2.
+**Use the Gerber, BOM and CPL files corresponding to the revision you intend to order.** The ordering guide includes downloads and assembly steps for all three revisions.
 
 Rev 3.0 was quoted at approximately US$25 per board, including shipping, for a batch of five. The ESP32-C6 and the new regulators did increase the BOM cost, unfortunately.
 
 #### Existing ESP32 designs
 
-Start with [PCB Rev 2.2](pcb/rev2.2/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md). Rev 2.2 corrects the known Rev 2.0 and Rev 2.1 board-file problems.
+Start with [PCB Rev 2.2](pcb/rev2.2/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md#rev-22). Rev 2.2 corrects the known Rev 2.0 and Rev 2.1 board-file problems.
 
 **Current status:** Rev 2.2 is the recommended manufacturing candidate; physical testing is still pending. A JLCPCB quote checked on September 19, 2026 was **$78.07 before shipping and tax for five fully assembled boards**, or about **$15.61 per board**. Prices and component availability can change.
 
