@@ -1,5 +1,14 @@
 # Order a Rev 2.2 board
 
+> [!IMPORTANT]
+> This ordering guide and its manufacturing files apply only to Rev 2.2 (ESP32).
+>
+> If you are ordering an ESP32-C6 board, see
+> [Rev 3.0 (manufactured and tested)](rev3.0/README.md)
+> or [Rev 3.1 (latest, untested)](rev3.1/README.md).
+>
+> Do not mix manufacturing files from different revisions.
+
 You do not need KiCad to order the board. This guide uses JLCPCB, but another PCB assembly company can use the same files.
 
 [Back to the project overview](../README.md) · [PCB revision index](README.md)

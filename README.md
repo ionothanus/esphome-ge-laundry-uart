@@ -21,9 +21,20 @@ Follow the [firmware setup guide](firmware/README.md) to choose a GEA2 or GEA3 c
 
 #### New! ESP32-C6 design
 
-Start with [PCB Rev 3.1](pcb/rev3.1/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md). Rev 3.1 massages the layout from 3.0, but has not yet been printed or tested. 3.0 has been manufactured and tested and is fine too. 
+There are two revisions of the ESP32-C6 board available:
 
-Rev 3.0 was quoted at something like USD$25/board shipped for five boards. The ESP32-C6 and the new regulators did increase the BOM cost, unfortunately. 
+| Revision | Status | Ordering information |
+| --- | --- | --- |
+| Rev 3.1 | Latest design, untested | [Rev 3.1 files and documentation](pcb/rev3.1/README.md) |
+| Rev 3.0 | Manufactured and tested | [Rev 3.0 manufacturing files and documentation](pcb/rev3.0/README.md) |
+
+Rev 3.1 incorporates some minor layout improvements over Rev 3.0, primarily around the voltage regulators. The manufacturing files have been updated, but this revision has not yet been manufactured or tested.
+
+If you want the latest design and don't mind being the first to test it, order Rev 3.1. If you want a board that has already been manufactured and tested on actual appliances, order Rev 3.0.
+
+**Use the Gerber, BOM and CPL files corresponding to the revision you intend to order.** The ordering guide below applies only to Rev 2.2.
+
+Rev 3.0 was quoted at approximately US$25 per board, including shipping, for a batch of five. The ESP32-C6 and the new regulators did increase the BOM cost, unfortunately.
 
 #### Existing ESP32 designs
 
